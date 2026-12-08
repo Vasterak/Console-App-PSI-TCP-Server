@@ -1,11 +1,12 @@
 # Update 2026
-I'm going through my personal GitHub and doing some purging and deciding what to delete and what is worth preserving.
-I think that this is worth saving even though I probably won't ever look at it again as I never did after finishing it :D
-With this update I'm making this repo public and I removed all personal information / links of the CTU FIT university employees for safety reasons.
-Also including testing binaries that (I think) was used for testing purposes, as I removed the direct links for download again for safety reasons.
+I'm going through my personal GitHub and doing some purging again, and I'm deciding what to delete and what is worth preserving.
+I think this project is worth saving even though I probably won't ever look at it again, as I never did with many other projects, but it's good to have some references and history.
 
-## All content is in Czech language
-Toto zadání jsem nevytvořil já. jedná se o Majetek FIT CVUT CZECH REPUBLIC, byla to semestrální práce, kterou jsem vykonával v roce 2023.
+With this update I'm making this repo public. I removed all personal information / links of the CTU FIT university employees for safety reasons.
+Also, I included testing binaries that (I think) were used as a simulation of the client, as I removed the direct links for the download from the university's servers. (again for safety reasons)
+
+# Assignment content is in Czech language
+Toto zadání jsem nevytvořil já. Autoři zadání jsou zaměstnanci FIT ČVUT Česká republika. Jednalo se o semestrální práci, kterou jsem vykonával v roce 2023.
 
 ## Anotace
 Cílem úlohy je vytvořit vícevláknový server pro TCP/IP komunikaci a implementovat komunikační protokol podle dané specifikace. Pozor, implementace klientské části není součástí úlohy! Klientskou část realizuje testovací prostředí.
